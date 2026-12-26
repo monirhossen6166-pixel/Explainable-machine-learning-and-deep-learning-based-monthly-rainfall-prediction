@@ -1,0 +1,2 @@
+# Explainable-machine-learning-and-deep-learning-based-monthly-rainfall-prediction
+An explainable machine learning and deep learning-based framework for monthly rainfall prediction using meteorological data. The project focuses on data preprocessing, feature engineering, model development, performance evaluation, and explainability techniques (SHAP) to improve prediction accuracy, interpretability..
